@@ -27,3 +27,6 @@ Thumbs.db
 *.njsproj
 *.sln
 *.swp
+
+# Carpetas duplicadas locales o subcarpetas de respaldo
+cloud-price-tracker/
