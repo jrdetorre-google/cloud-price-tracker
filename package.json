@@ -1,0 +1,38 @@
+{
+  "name": "cloud-price-tracker",
+  "version": "1.0.0",
+  "description": "Premium Amazon and Wallapop Price Tracker with Google Cloud integrations and Dark Glassmorphic UI",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "node server/server.js",
+    "server:dev": "node --watch server/server.js",
+    "client": "npm run dev --prefix client",
+    "install:all": "npm install --registry=https://registry.npmjs.org/ && npm install --prefix client --registry=https://registry.npmjs.org/",
+    "dev": "npx concurrently \"npm run server:dev\" \"npm run client\""
+  },
+  "keywords": [
+    "price-tracker",
+    "amazon",
+    "wallapop",
+    "google-cloud",
+    "firestore",
+    "glassmorphism",
+    "react"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "@google-cloud/firestore": "^7.7.0",
+    "@google-cloud/scheduler": "^4.2.0",
+    "axios": "^1.6.8",
+    "cheerio": "^1.0.0-rc.12",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.13"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

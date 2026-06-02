@@ -1,0 +1,29 @@
+# Dependencias de Node
+node_modules/
+client/node_modules/
+
+# Archivos de entorno y credenciales sensibles (¡CRÍTICO no subirlos!)
+.env
+*.env
+*.json.key
+secrets.js
+gcp-key.json
+gcp-credentials.json
+gcp_credentials.json
+
+# Base de datos local de desarrollo / simulaciones
+db.json
+
+# Carpetas de compilación de producción (Vite build)
+client/dist/
+
+# Archivos de sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

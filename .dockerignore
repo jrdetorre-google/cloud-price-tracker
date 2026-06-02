@@ -1,0 +1,22 @@
+# Ignorar node_modules locales para evitar conflictos de arquitectura (macOS vs Linux)
+node_modules/
+client/node_modules/
+
+# Ignorar compilaciones locales
+client/dist/
+
+# Ignorar archivos de configuración y persistencia local
+.env
+.env.local
+db.json
+
+# Ignorar git y logs
+.git/
+.gitignore
+*.log
+npm-debug.log*
+
+# Ignorar archivos del IDE/sistema
+.DS_Store
+.vscode/
+.idea/
